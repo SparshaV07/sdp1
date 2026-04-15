@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fancy To-Do App</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="page-shell">
+        <section class="todo-card">
+            <div class="header">
+                <div>
+                    <p class="eyebrow">Personal Organizer</p>
+                    <h1>Fancy To-Do List</h1>
+                </div>
+                <span class="badge">Add • Edit • Delete</span>
+            </div>
+
+            <div class="input-group">
+                <input id="task-input" type="text" placeholder="Type a new task..." aria-label="New task">
+                <button id="add-task-btn" type="button">Add Task</button>
+            </div>
+
+            <ul id="task-list" class="task-list"></ul>
+            <p class="hint">Tap a task to mark it complete; use edit or delete icons to manage items.</p>
+        </section>
+    </div>
+    <script src="js/script.js"></script>
+</body>
+</html>
